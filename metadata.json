@@ -1,0 +1,5 @@
+{
+  "name": "ShopSmart AI",
+  "description": "A smart shopping list manager backed by Google Sheets, featuring AI-powered price estimation and category management.",
+  "requestFramePermissions": []
+}
